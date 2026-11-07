@@ -6,7 +6,7 @@ title: Alexander Raistrick
 
 I'm a final-year Ph.D student at Princeton University advised by [Jia Deng](https://www.cs.princeton.edu/~jiadeng/).  I work on [Infinigen](https://infinigen.org), a procedural generator of the 3D world.
 
-Previously, I was an undergrad at the University of Michigan, and was fortunate to work with [David Fouhey](https://web.eecs.umich.edu/~fouhey/) and previously [Michael Nebeling](http://michael-nebeling.de/).
+Previously, I was an undergrad at the University of Michigan, and was fortunate to work with [David Fouhey](https://cs.nyu.edu/~fouhey/) and previously [Michael Nebeling](http://michael-nebeling.de/).
 
 [Email](mailto:araistrick@princeton.edu) / [GitHub](https://github.com/araistrick) / [Google Scholar](https://scholar.google.com/citations?user=GYwaBgoAAAAJ&hl=en) / [Twitter](https://twitter.com/alex_raistrick) — Send me anonymous feedback [here](https://docs.google.com/forms/d/e/1FAIpQLSclvXp7rPuOjqX7T2s2AhVf62mVm1KBQG2wI-K_H98MKl55fw/viewform?usp=header)!
 
