@@ -8,43 +8,32 @@ I'm a final-year Ph.D student at Princeton University advised by [Jia Deng](http
 
 Previously, I was an undergrad at the University of Michigan, and was fortunate to work with [David Fouhey](https://cs.nyu.edu/~fouhey/) and previously [Michael Nebeling](http://michael-nebeling.de/).
 
-[Email](mailto:araistrick@princeton.edu) / [GitHub](https://github.com/araistrick) / [Google Scholar](https://scholar.google.com/citations?user=GYwaBgoAAAAJ&hl=en) / [Twitter](https://twitter.com/alex_raistrick) — Send me anonymous feedback [here](https://docs.google.com/forms/d/e/1FAIpQLSclvXp7rPuOjqX7T2s2AhVf62mVm1KBQG2wI-K_H98MKl55fw/viewform?usp=header)!
+[Email](mailto:araistrick@princeton.edu) / [GitHub](https://github.com/araistrick) / [Google Scholar](https://scholar.google.com/citations?user=GYwaBgoAAAAJ&hl=en) / [Twitter](https://twitter.com/alex_raistrick) / Send me anonymous feedback [here](https://docs.google.com/forms/d/e/1FAIpQLSclvXp7rPuOjqX7T2s2AhVf62mVm1KBQG2wI-K_H98MKl55fw/viewform?usp=header)! / [Send me a (paper) letter!](#letter)
+
+<div id="letter">
+<p>Send me a letter and I will reply! I love handwriting and stationery and stuff, but no need to make your letter fancy. I have received <code>0</code> letters so far, be the first! No serious topics like collaborations or jobs, I don't want there to be any career or other benefit to sending a letter. But other chats or research discussion is fun.</p>
+<p>Please mail to the Princeton CS department at <em>35 Olden St Princeton, NJ 08540</em> and include a return address. Please also email me to let me know to hunt for the letter, as the Princeton CS mail system is currently chaos.</p>
+</div>
 
 (New!) I am currently interning at Google DeepMind NYC!
 
 ## Research
 
-- ### [Infinigen: Infinite Photorealistic Worlds using Procedural Generation](https://github.com/princeton-vl/infinigen)
+- ![Infinigen video](https://youtu.be/6tgspeI-GHY)
 
-  [![Infinigen video](Attachments/infinigen-youtube.jpg)](https://youtu.be/6tgspeI-GHY)
+  [Infinigen: Infinite Photorealistic Worlds using Procedural Generation](#infinigen-infinite-photorealistic-worlds-using-procedural-generation)
 
-  [](#authors) _Alexander Raistrick, Lahav Lipson, Zeyu Ma, Lingjie Mei, Mingzhe Wang, Yiming Zuo, Karhan Kayan, Hongyu Wen, Beining Han, Yihan Wang, Alejandro Newell, Hei Law, Ankit Goyal, Kaiyu Yang, Jia Deng_ — **CVPR 2023**.
+- ![Infinigen 2 video](https://www.youtube.com/watch?v=_T-BAda645U)
 
-  [github](https://github.com/princeton-vl/infinigen) / [website](https://infinigen.org/) / [arxiv](https://arxiv.org/abs/2306.09310) / [dataset](https://huggingface.co/datasets/infinigen/2023-10-nature-preview) / [video](https://youtu.be/6tgspeI-GHY) / [proceedings](https://openaccess.thecvf.com/content/CVPR2023/html/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.html)
+  [ProcFunc: Function-Oriented Abstractions for Procedural 3D Generation in Python](#procfunc-function-oriented-abstractions-for-procedural-3d-generation-in-python) **(New!)**
 
-- ### [ProcFunc: Function-Oriented Abstractions for Procedural 3D Generation in Python](https://github.com/princeton-vl/procfunc) **(New!)**
+- ![[Attachments/infinigen_indoor.jpeg|400]]
 
-  [![Infinigen 2 video](Attachments/infinigen2-youtube.jpg)](https://www.youtube.com/watch?v=_T-BAda645U)
+  [Infinigen Indoors: Photorealistic Indoor Scenes using Procedural Generation](#infinigen-indoors-photorealistic-indoor-scenes-using-procedural-generation)
 
-  [](#authors) _Alexander Raistrick, Karhan Kayan, Jack Nugent, David Yan, Lingjie Mei, Meenal Parakh, Hongyu Wen, Dylan Li, Yiming Zuo, Erich Liang, Jia Deng_ — **Arxiv 2026-04-29**.
+- ![[Attachments/ca-infinigen-sim.mp4|400]]
 
-  [github](https://github.com/princeton-vl/procfunc) / [arxiv](https://arxiv.org/abs/2604.26943) / [dataset](https://huggingface.co/datasets/infinigen/2026-08-flying-indoor-preview)
-
-- ### [Infinigen Indoors: Photorealistic Indoor Scenes using Procedural Generation](https://github.com/princeton-vl/infinigen)
-
-  ![[Attachments/infinigen_indoor.jpeg|400]]
-
-  [](#authors) _Alexander Raistrick\*, Lingjie Mei\*, Karhan Kaan Kayan\* (\*equal contribution), David Yan, Yiming Zuo, Beining Han, Hongyu Wen, Meenal Parakh, Stamatis Alexandropoulos, Lahav Lipson, Zeyu Ma, Jia Deng_ — **CVPR 2024**.
-
-  [github](https://github.com/princeton-vl/infinigen) / [website](https://infinigen.org/) / [arxiv](https://arxiv.org/abs/2406.11824) / [proceedings](https://openaccess.thecvf.com/content/CVPR2024/html/Raistrick_Infinigen_Indoors_Photorealistic_Indoor_Scenes_using_Procedural_Generation_CVPR_2024_paper.html)
-
-- ### [Infinigen Articulated: Procedural Generation of Articulated Simulation-Ready Assets](https://github.com/princeton-vl/infinigen/blob/main/docs/source/ExportingToSimulators.md)
-
-  ![[Attachments/ca-infinigen-sim.mp4|400]]
-
-  [](#authors) _Abhishek Joshi, Beining Han, Jack Nugent, Max Gonzalez Saez-Diez, Yiming Zuo, Jonathan Liu, Hongyu Wen, Stamatis Alexandropoulos, Karhan Kayan, Anna Calveri, Tao Sun, Gaowen Liu, Yi Shao, Alexander Raistrick, Jia Deng_ — **CoRL 2026**.
-
-  [github](https://github.com/princeton-vl/infinigen/blob/main/docs/source/ExportingToSimulators.md) / [arxiv](https://arxiv.org/abs/2505.10755) / [dataset](https://huggingface.co/datasets/princeton-vl/infinigen-articulated)
+  [Infinigen Articulated: Procedural Generation of Articulated Simulation-Ready Assets](#infinigen-articulated-procedural-generation-of-articulated-simulation-ready-assets)
 
 ### All Papers
 

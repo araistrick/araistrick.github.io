@@ -638,7 +638,7 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
                     width: "600px",
                     src: playlistId
                       ? `https://www.youtube.com/embed/${videoId}?list=${playlistId}`
-                      : `https://www.youtube.com/embed/${videoId}`,
+                      : `https://www.youtube.com/embed/${videoId}?enablejsapi=1`,
                   }
                 } else if (playlistId) {
                   // YouTube playlist only.
