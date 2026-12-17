@@ -3,7 +3,7 @@ title: Alexander Raistrick
 ---
 
 
-![[Attachments/profile_circle_small.png]]
+![[Attachments/profile_square_small.webp]]
 # Alexander Raistrick
 
 I'm a final-year Ph.D student at Princeton University advised by [Jia Deng](https://www.cs.princeton.edu/~jiadeng/).  I work on [Infinigen](https://infinigen.org), a procedural generator of the 3D world.

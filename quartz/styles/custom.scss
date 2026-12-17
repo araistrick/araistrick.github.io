@@ -292,13 +292,13 @@ img {
   height: auto;
 }
 
-article > p:has(> img[src*="profile_circle"]) {
+article > p:has(> img[src*="profile_square"]) {
   float: right;
   width: 10.5rem;
   margin: 0 0 1rem 2rem;
 }
 
-article > p > img[src*="profile_circle"] {
+article > p > img[src*="profile_square"] {
   display: block;
   width: 100%;
   aspect-ratio: 1;
@@ -306,7 +306,7 @@ article > p > img[src*="profile_circle"] {
 }
 
 @media (max-width: 34rem) {
-  article > p:has(> img[src*="profile_circle"]) {
+  article > p:has(> img[src*="profile_square"]) {
     width: 6rem;
     margin-left: 1rem;
   }
