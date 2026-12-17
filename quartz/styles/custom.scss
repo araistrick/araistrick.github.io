@@ -291,3 +291,23 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+article > p:has(> img[src*="profile_circle"]) {
+  float: right;
+  width: 10.5rem;
+  margin: 0 0 1rem 2rem;
+}
+
+article > p > img[src*="profile_circle"] {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+@media (max-width: 34rem) {
+  article > p:has(> img[src*="profile_circle"]) {
+    width: 6rem;
+    margin-left: 1rem;
+  }
+}
