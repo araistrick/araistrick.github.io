@@ -291,23 +291,3 @@ img {
   max-width: 100%;
   height: auto;
 }
-
-article > p:has(> img[src*="profile_square"]) {
-  float: right;
-  width: 15.75rem;
-  margin: 0 0 1rem 2rem;
-}
-
-article > p > img[src*="profile_square"] {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-}
-
-@media (max-width: 34rem) {
-  article > p:has(> img[src*="profile_square"]) {
-    width: 8rem;
-    margin-left: 1rem;
-  }
-}
