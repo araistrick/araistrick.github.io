@@ -233,6 +233,14 @@ a:visited {
   text-decoration: underline;
 }
 
+:is(article, footer) p > em > a:not([role="anchor"]) {
+  text-decoration: none;
+}
+
+:is(article, footer) p > em > a:not([role="anchor"]):hover {
+  text-decoration: underline;
+}
+
 :is(article, footer) p [data-email-text] {
   cursor: pointer;
   text-decoration: underline;
